@@ -30,7 +30,7 @@ public final class MainHook implements IXposedHookLoadPackage {
                         }
                     });
         } catch (Throwable t) {
-            XposedBridge.log("[LittleElephantHook] Failed to install hooks: " + t);
+            XposedBridge.log("[XiaoXiangUnlocker] Failed to install hooks: " + t);
         }
     }
 
