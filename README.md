@@ -2,13 +2,13 @@
 
 ## Русский
 
-В новых версиях XiaoXiang Electric из Google Play во вкладке **Parameter** производитель оставил только информацию и базовые настройки. Остальные параметры батареи пропали из интерфейса, и приходится искать старые моды. В некоторых из них перепутаны регистры EEPROM — с настройками батареи так экспериментировать не хочется.
+В новых версиях XiaoXiang Electric из Google Play во вкладке **Parameter** производитель оставил только информацию и базовые настройки. Остальные параметры батареи пропали из интерфейса, и приходится искать старые моды. В некоторых из них перепутаны регистры EEPROM, а с батареей так экспериментировать не хочется.
 
 Я сделал небольшой модуль для LSPosed: он открывает все 11 разделов Parameter прямо в оригинальном приложении из Google Play. Сам APK приложения и его подпись модуль не меняет.
 
 ### Что открывается
 
-Protection Params, Protection Counts, Current Settings, Temperature Settings, Balance Settings, Capacity Voltage, Connect Resistance, Function Setting, System Setting и остальные разделы — всего 11 пунктов.
+Protection Params, Protection Counts, Current Settings, Temperature Settings, Balance Settings, Capacity Voltage, Connect Resistance, Function Setting, System Setting и остальные, всего 11 пунктов.
 
 ### Что нужно
 
@@ -21,7 +21,7 @@ Protection Params, Protection Counts, Current Settings, Temperature Settings, Ba
 
 ### Установка
 
-1. Установите XiaoXiang Electric из Play Market и войдите в аккаунт.
+1. Установите XiaoXiang Electric из Google Play и войдите в аккаунт.
 2. Установите APK модуля из [Releases](../../releases).
 3. Включите модуль в LSPosed и отметьте XiaoXiang Electric в списке приложений.
 4. Перезапустите приложение.
@@ -52,7 +52,7 @@ Protection Params, Protection Counts, Current Settings, Temperature Settings, Ba
 
 ### Осторожно
 
-Крутите пороги токов и напряжений с умом. За состояние батареи отвечаете вы.
+Модуль только открывает настройки. Если поставить неправильные пороги тока или напряжения, можно испортить батарею, так что меняйте их, только если понимаете, что делаете.
 
 ## English
 
@@ -62,7 +62,7 @@ I made a small LSPosed module that opens all 11 Parameter sections in the origin
 
 ### What it unlocks
 
-Protection Params, Protection Counts, Current Settings, Temperature Settings, Balance Settings, Capacity Voltage, Connect Resistance, Function Setting, System Setting, and the remaining sections — 11 items in total.
+Protection Params, Protection Counts, Current Settings, Temperature Settings, Balance Settings, Capacity Voltage, Connect Resistance, Function Setting, System Setting, and the rest, 11 sections in total.
 
 ### Requirements
 
@@ -106,4 +106,4 @@ The module hooks `ParamsFragment.initDataList(boolean)`, passes `true` in place 
 
 ### Be careful
 
-Set current and voltage limits with care. You are responsible for your battery.
+The module only unlocks the settings. Wrong current or voltage limits can damage your battery, so change them only if you know what you're doing.
